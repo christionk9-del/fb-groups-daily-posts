@@ -1,4 +1,4 @@
-# Dec 31, 2026
+# Jan 1, 2027
 
 ## LinkedIn
 
@@ -6,16 +6,14 @@ No final post today.
 
 ## X
 
-Before you connect an AI agent to your inbox, ask:
+One AI agent writes the code for my economy globe. Another reviews it.
 
-- What customer data can it read?
-- Can it send messages on its own?
-- Who approves sensitive actions?
-- Could a malicious email trick it?
+On Dec 27 the reviewer logged 7 price-alert bugs. All 7 were fixed that day.
 
-Free 60-second self-check, no signup. Tap "AI self-assessment":
-https://aqscyber.com/
+Ask your reviewer for the file, the line and steps to reproduce each bug.
 
-## Post to Facebook groups
+https://www.macromaps.tech
 
-Prefer the LinkedIn version for Facebook groups because it is longer. The X version is a short alternative. Post only the post text itself. Today, use the X version, since there is no final LinkedIn post.
+Not financial advice.
+
+https://x.com/ChristionKirkl1/status/2139060461731512385
